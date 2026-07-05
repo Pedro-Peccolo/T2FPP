@@ -1,0 +1,13 @@
+config,nodes,procs,tasks_per_node,t1,t2,t3
+# Preencha t1,t2,t3 com os 3 tempos (em segundos) medidos no cluster.
+# O script usa a MEDIANA dos 3. Mantenha o baseline (seq) como primeira linha.
+# Deixe linhas sem dados em branco (serão ignoradas).
+seq,1,1,1,,,
+esc2,1,2,2,,,
+esc4,1,4,4,,,
+esc8,1,8,8,,,
+ht_fisico,1,16,16,,,
+ht_oversub,1,32,32,,,
+net8_2no,2,8,4,,,
+net16_2no,2,16,8,,,
+net16_4no,4,16,4,,,
